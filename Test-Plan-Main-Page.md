@@ -1,3 +1,3 @@
-Part 1
-Part 2
-Part 3
+* Part1
+* Part2
+* Part3
