@@ -3,7 +3,7 @@
 
 # Training
 ## Part 1: User is able to train to improve a skill
-## Part 2: Exiting out of training pauses skill training
+## Part 2: Exiting out of skill tree or switching to different skill pane does not pause training
 
 # Skill Effects
 * Coming soon...
