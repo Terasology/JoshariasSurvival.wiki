@@ -2,7 +2,6 @@
 
 ***
 
-# Hunger & Thirst
 ## Thirst
 ### Part 1: Thirst bar goes down over time, and user is able to drink water to fill bar.
 1. Check thirst bar using `getThirstLevel`. Keep track of the number given.
