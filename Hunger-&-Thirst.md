@@ -24,7 +24,12 @@
 5. Set time back to normal using `setTimeDilation 10`.
 6. View health using `showHeath`
 <br/>**Verify:** Number is less than 100.
-### Part 3: Character can eventually die when thirsty.
+### Part 3: Character can die of thirst.
+1. **If necessary** set hunger bar and health bar to max using `hungerSet 100` and `HealthMax`
+2. Take critical damage using `setMaxHealth 90`
+3. Set thirst bar to 0 using `thirstSet 0`.
+4. Speed up time using `setTimeDilation 10`.
+<br/>**Verify:** Character dies due to thirst.
 
 ## Hunger
 ### Part 1: hunger bar goes down over time, and user is able to eat food to fill bar.
