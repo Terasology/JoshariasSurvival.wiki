@@ -1,4 +1,6 @@
 # About
+JoshariasSurvival has a hunger and thirst feature. This can be tracked by the hunger bar (orange bar) and thirst bar (blue bar) above the health bar. This test plan is to specifically test hunger and thirst.
+![image](https://user-images.githubusercontent.com/47125735/55759233-7a5dd800-5a1e-11e9-9bf5-42351025443f.png)
 
 ***
 
