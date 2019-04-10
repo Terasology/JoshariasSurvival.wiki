@@ -60,7 +60,7 @@ Before testing these test cases, make sure to create a fresh new world using the
 4. Enter `finishTrainingEventualSkill`.
 5. Repeat steps 1-4 until fitness reaches to level 3.
 6. Select either "Swimming"/"Running"
-**Verify:** User is able to train swimming and running.
+<br/>**Verify:** User is able to train swimming and running.
 
 ## Skill Effects
 * These test cases are a work in progress...
