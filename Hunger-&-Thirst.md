@@ -29,7 +29,7 @@ JoshariasSurvival has a hunger and thirst feature. This can be tracked by the hu
 4. Speed up time using `setTimeDilation 10`.
 <br/>**Verify:** Character slowly looses heart containers
 5. Set time back to normal using `setTimeDilation 10`.
-6. View health using `showHeath`
+6. View health using `showHealth`
 <br/>**Verify:** Number is less than 100.
 
 ### Part 3: Character can die of thirst.
@@ -58,7 +58,7 @@ JoshariasSurvival has a hunger and thirst feature. This can be tracked by the hu
 4. Speed up time using `setTimeDilation 10`.
 <br/>**Verify:** Character slowly looses heart containers
 5. Set time back to normal using `setTimeDilation 10`.
-6. View health using `showHeath`
+6. View health using `showHealth`
 <br/>**Verify:** Number is less than 100.
 
 ### Part 3: Character can eventually die when hungry.
