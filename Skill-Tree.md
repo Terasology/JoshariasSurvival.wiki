@@ -47,7 +47,7 @@ Before testing these test cases, make sure to create a fresh new world using the
 2. Select "Crafting"
 3. Select Start training skill, then immediately stop.
 4. Click "Idle"
-**Verify:** The "Idle" skill is being trained.
+<br/>**Verify:** The "Idle" skill is being trained.
 
 
 ## Skill Effects
