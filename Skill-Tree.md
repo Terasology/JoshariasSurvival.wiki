@@ -23,12 +23,16 @@ Before testing these test cases, make sure to create a fresh new world using the
 3. Press `esc` to exit.
 
 ## Training Skills
-### Part 1: User is able to train to improve a skill.
+### Part 1: User is able to train a skill and level up.
 1. Open skill tree using `L`.
 2. Click on "Crafting" skill.
 <br/>**Verify:** Progress level contains current level and experience points.
 3. Click `Start Training`.
 <br/>**Verify:** experience points goes up over time.
+4. Click `f1` to bring up command prompt
+5. Enter `setTimeDilation 35` to speed up time
+**Verify:** Crafting skill is able to reach the next level after filling experience bar.
+6. Set time back to normal using  `setTimeDilation 1`.
 
 ### Part 2: Switching to a different skill pane or exiting out of skill tree does not stop training.
 1. Open skill tree using `L`.
@@ -42,13 +46,21 @@ Before testing these test cases, make sure to create a fresh new world using the
 8. View "Crafting" skill.
 <br/> **Verify:** Experience points increased compared from before and is still increasing.
 
-### Part 3: After selecting `Stop Training` on a skill, Idle will be trained automatically.
+### Part 3: After selecting Stop Training on a skill, Idle will be trained automatically.
 1. Open skill tree using `L`
 2. Select "Crafting"
 3. Select Start training skill, then immediately stop.
 4. Click "Idle"
 <br/>**Verify:** The "Idle" skill is being trained.
 
+### Part 4: Character can unlock and train unlocked skills if requirements met.
+1. Open skill tree using `L`.
+2. Select "Fitness" and `Start Training`.
+3. Open command prompt using `f1`.
+4. Enter `finishTrainingEventualSkill`.
+5. Repeat steps 1-4 until fitness reaches to level 3.
+6. Select either "Swimming"/"Running"
+**Verify:** User is able to train swimming and running.
 
 ## Skill Effects
 * These test cases are a work in progress...
