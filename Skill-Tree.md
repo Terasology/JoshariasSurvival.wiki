@@ -3,10 +3,11 @@ The skill tree offers a player unique skills to improve their gameplay. Each ski
 
 ***
 
-![image](https://user-images.githubusercontent.com/47125735/55772416-bd856e80-5a51-11e9-8fec-571b5ee4181a.png)
-
+![image](https://user-images.githubusercontent.com/47125735/55916856-2cc6a400-5bb3-11e9-8d39-78802e32d3f2.png)
 
 ***
+# Setup Information
+Before testing these test cases, make sure to create a fresh new world using the JoshariasSurvival mod.
 
 ## Skill Tree Pane
 ### Part 1: All skills appear with correct information
@@ -14,13 +15,40 @@ The skill tree offers a player unique skills to improve their gameplay. Each ski
  <br/>**Verify:** (Reference image under [About](https://github.com/Terasology/JoshariasSurvival/wiki/Skill-Tree/_edit#about) section)
     1. Skill pane opens
     2. These skill options appear: Swimming, Running, Crafting, Fitness, Assembling, Idle
-2. Click into each skill tree shows the correct "Skill", "Progress", "Description", and "Start Training" bar
- <br/>(Some skills will have the "Start Training" bar grayed about due to required skills not being met)
+2. Click into each skill tree.
+**Verify:**
+ 1. Each skill shows the correct "Skill", "Progress", "Description", and "Start Training" bar.
+ 2. None of the skills are being trained.
+ <br/> **Note:** Some skills will have the `Start Training` button grayed about due to required skills not being met.
 3. Press `esc` to exit.
 
-## Training
-### Part 1: User is able to train to improve a skill
-### Part 2: Exiting out of skill tree or switching to different skill pane does not pause training
+## Training Skills
+### Part 1: User is able to train to improve a skill.
+1. Open skill tree using `L`.
+2. Click on "Crafting" skill.
+<br/>**Verify:** Progress level contains current level and experience points.
+3. Click `Start Training`.
+<br/>**Verify:** experience points goes up over time.
+
+### Part 2: Switching to a different skill pane or exiting out of skill tree does not stop training.
+1. Open skill tree using `L`.
+2. Select "Crafting". Keep track of current experience points.
+3. Select `Start Training`.
+4. Click a different skill.
+5. Wait a few seconds, then switch back to "Crafting".
+<br/> **Verify:** Experience points increased compared from before and is still increasing.
+6. Press `esc` to exit from skill tree.
+7. Wait a few seconds, then press `L`.
+8. View "Crafting" skill.
+<br/> **Verify:** Experience points increased compared from before and is still increasing.
+
+### Part 3: After selecting `Stop Training` on a skill, Idle will be trained automatically.
+1. Open skill tree using `L`
+2. Select "Crafting"
+3. Select Start training skill, then immediately stop.
+4. Click "Idle"
+**Verify:** The "Idle" skill is being trained.
+
 
 ## Skill Effects
 * These test cases are a work in progress...
