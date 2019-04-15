@@ -31,7 +31,7 @@ Before testing these test cases, make sure to create a fresh new world using the
 <br/>**Verify:** experience points goes up over time.
 4. Click `f1` to bring up command prompt
 5. Enter `setTimeDilation 35` to speed up time
-**Verify:** Crafting skill is able to reach the next level after filling experience bar.
+ <br/>**Verify:** Crafting skill is able to reach the next level after filling experience bar.
 6. Set time back to normal using  `setTimeDilation 1`.
 
 ### Part 2: Switching to a different skill pane or exiting out of skill tree does not stop training.
