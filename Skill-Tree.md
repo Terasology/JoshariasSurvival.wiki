@@ -12,7 +12,7 @@ Before testing these test cases, make sure to create a fresh new world using the
 ## Skill Tree Pane
 ### Part 1: All skills appear with correct information
 1. Click `L` 
- <br/>**Verify:** (Reference image under [About](https://github.com/Terasology/JoshariasSurvival/wiki/Skill-Tree/_edit#about) section)
+ <br/>**Verify:** (Reference image under [About](https://github.com/Terasology/JoshariasSurvival/wiki/Skill-Tree#about) section)
     1. Skill pane opens
     2. These skill options appear: Swimming, Running, Crafting, Fitness, Assembling, Idle
 2. Click into each skill tree.
