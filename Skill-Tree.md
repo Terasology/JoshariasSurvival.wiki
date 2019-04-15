@@ -34,7 +34,18 @@ Before testing these test cases, make sure to create a fresh new world using the
  <br/>**Verify:** Crafting skill is able to reach the next level after filling experience bar.
 6. Set time back to normal using  `setTimeDilation 1`.
 
-### Part 2: Switching to a different skill pane or exiting out of skill tree does not stop training.
+### Part 2: Character cannot train more than 1 skill at a time.
+1. Open skill tree using `L`.
+2. Click on "Crafting" skill.
+3. Click `Start Training`.
+<br/>**Verify:** Crafting is being trained.
+4. Click "Fitness" skill
+5. Click `Start Training`
+<br/>**Verify:** Fitness skill is being trained.
+6. Click Back into "Crafting" skill
+<br/>**Verify:** Crafting skill is not being trained.
+
+### Part 3: Switching to a different skill pane or exiting out of skill tree does not stop training.
 1. Open skill tree using `L`.
 2. Select "Crafting". Keep track of current experience points.
 3. Select `Start Training`.
@@ -46,14 +57,14 @@ Before testing these test cases, make sure to create a fresh new world using the
 8. View "Crafting" skill.
 <br/> **Verify:** Experience points increased compared from before and is still increasing.
 
-### Part 3: After selecting Stop Training on a skill, Idle will be trained automatically.
+### Part 4: After selecting Stop Training on a skill, Idle will be trained automatically.
 1. Open skill tree using `L`
 2. Select "Crafting"
 3. Select Start training skill, then immediately stop.
 4. Click "Idle"
 <br/>**Verify:** The "Idle" skill is being trained.
 
-### Part 4: Character can unlock and train unlocked skills if requirements met.
+### Part 5: Character can unlock and train unlocked skills if requirements met.
 1. Open skill tree using `L`.
 2. Select "Fitness" and `Start Training`.
 3. Open command prompt using `f1`.
