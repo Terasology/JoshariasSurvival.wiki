@@ -74,4 +74,4 @@ Before testing these test cases, make sure to create a fresh new world using the
 <br/>**Verify:** User is able to train swimming and running.
 
 ## Skill Effects
-* These test cases are a work in progress...
+Work in progress..
