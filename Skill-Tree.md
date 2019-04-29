@@ -17,8 +17,8 @@ Before testing these test cases, make sure to create a fresh new world using the
     2. These skill options appear: Swimming, Running, Crafting, Fitness, Assembling, Idle
 2. Click into each skill tree.
  <br/>**Verify:**
- 1. Each skill shows the correct "Skill", "Progress", "Description", and "Start Training" bar.
- 2. None of the skills are being trained.
+    1. Each skill shows the correct "Skill", "Progress", "Description", and "Start Training" bar.
+    2. None of the skills are being trained.
  <br/> **Note:** Some skills will have the `Start Training` button grayed about due to required skills not being met.
 3. Press `esc` to exit.
 
