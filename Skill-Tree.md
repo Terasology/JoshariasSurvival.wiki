@@ -74,4 +74,10 @@ Before testing these test cases, make sure to create a fresh new world using the
 <br/>**Verify:** User is able to train swimming and running.
 
 ## Skill Effects
-Work in progress..
+### Part 1: Crafting
+### Part 2: Fitness
+### Part 3: Running
+### Part 4: Swimming
+### Part 5: Fitness
+### Part 6: Assembly
+### Part 7: Idle
