@@ -65,19 +65,46 @@ Before testing these test cases, make sure to create a fresh new world using the
 <br/>**Verify:** The "Idle" skill is being trained.
 
 ### Part 5: Character can unlock and train unlocked skills if requirements met.
-1. Open skill tree using `L`.
-2. Select "Fitness" and `Start Training`.
-3. Open command prompt using `f1`.
-4. Enter `finishTrainingEventualSkill`.
-5. Repeat steps 1-4 until fitness reaches to level 3.
-6. Select either "Swimming"/"Running"
+1. Open console commands pressing `f1`
+2. Type in `giveSkillBook ManualLaborEventualSkills:FitnessSkill 3`
+3. Use book that appears in inventory after using command
+<br/>**Verify:** Fitness skill is now level 3
+4. Select either "Swimming"/"Running"
 <br/>**Verify:** User is able to train swimming and running.
 
-## Skill Effects
+## Skill Effects (Test cases are unable to be tested. Needs method to check character stats)
+**It is recommended to create a new world before testing these test cases**
 ### Part 1: Crafting
 ### Part 2: Fitness
+1. Open console commands pressing `f1`
+2. Get character skill stats using `[not created yet]`
+3. Type in `giveSkillBook ManualLaborEventualSkills:FitnessSkill 2`
+<br/>**Verify:** Fitness skill is now level 2
+4. Use skill book (found in inventory after using `giveSkill`command)
+5. Get character skill stats using `[not created yet]`
+<br/>**Verify:** Swimming, Running and Climbing speed improved
 ### Part 3: Running
+1. Open console commands pressing `f1`
+2. Get character skill stats using `[not created yet]`
+3. Type in `giveSkillBook ManualLaborEventualSkills:RunningSkill 2`
+<br/>**Verify:** Swimming skill is now level 2
+4. Use skill book (found in inventory after using `giveSkill`command)
+5. Get character skill stats using `[not created yet]`
+<br/>**Verify:** Running speed improved
 ### Part 4: Swimming
-### Part 5: Fitness
-### Part 6: Assembly
-### Part 7: Idle
+1. Open console commands pressing `f1`
+2. Get character skill stats using `[not created yet]`
+3. Type in `giveSkillBook ManualLaborEventualSkills:SwimmingSkill 2`
+<br/>**Verify:** Swimming skill is now level 2
+4. Use skill book (found in inventory after using `giveSkill`command)
+5. Get character skill stats using `[not created yet]`
+<br/>**Verify:** Swimming speed improved
+### Part 5: Assembly
+1. Open console commands pressing `f1`
+2. Get character skill stats using `[not created yet]`
+3. Type in `giveSkillBook ManualLaborEventualSkills:AssemblySkill 2`
+<br/>**Verify:** Assembly skill is now level 2
+4. Use skill book (found in inventory after using `giveSkill`command)
+5. Get character skill stats using `[not created yet]`
+<br/>**Verify:** Assembly speed improved
+### Part 6: Idle
