@@ -82,7 +82,7 @@ Before testing these test cases, make sure to create a fresh new world using the
 <br/>**Verify:** Fitness skill is now level 2
 4. Use skill book (found in inventory after using `giveSkill`command)
 5. Get character skill stats using `[not created yet]`
-<br/>**Verify:** Swimming, Running and Climbing speed improved
+<br/>**Verify:** Swimming, Running, and Climbing speed improved
 ### Part 3: Running
 1. Open console commands pressing `f1`
 2. Get character skill stats using `[not created yet]`
