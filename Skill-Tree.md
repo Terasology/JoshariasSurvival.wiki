@@ -107,4 +107,11 @@ Before testing these test cases, make sure to create a fresh new world using the
 4. Use skill book (found in inventory after using `giveSkill`command)
 5. Get character skill stats using `[not created yet]`
 <br/>**Verify:** Assembly speed improved
-### Part 6: Idle
+### Part 6: Idle 
+1. Open console commands pressing `f1`
+2. Get character skill stats using `[not created yet]`
+3. Type in `giveSkillBook ManualLaborEventualSkills:IdleSkill 2`
+<br/>**Verify:** Assembly skill is now level 2
+4. Use skill book (found in inventory after using `giveSkill`command)
+5. Get character skill stats using `[not created yet]`
+<br/>**Verify:** None of the stats have changed.
