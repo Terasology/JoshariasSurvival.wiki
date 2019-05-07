@@ -9,3 +9,7 @@
 <br/> **Verify:** World is created and loads without crashes or hanging
 
 # Test Plans
+* [Hunger & Thirst](https://github.com/Terasology/JoshariasSurvival/wiki/Hunger-&-Thirst)
+* [Berries](https://github.com/Terasology/JoshariasSurvival/wiki/Berries)
+* [Skill Tree](https://github.com/Terasology/JoshariasSurvival/wiki/Skill-Tree)
+* [Technical Tree](https://github.com/Terasology/JoshariasSurvival/wiki/Techincal-Tree)
