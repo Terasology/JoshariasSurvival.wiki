@@ -72,7 +72,7 @@ Before testing these test cases, make sure to create a fresh new world using the
 4. Select either "Swimming"/"Running"
 <br/>**Verify:** User is able to train swimming and running.
 
-## Skill Effects (Test cases are unable to be tested. Needs method to check character stats)
+## Skill Effects <br/>(5/6/2019: Test cases are unable to be tested. Mod needs method to check character stats)
 **It is recommended to create a new world before testing these test cases**
 ### Part 1: Crafting
 ### Part 2: Fitness
