@@ -4,7 +4,7 @@
 ***
 
 # Test Plan
-*  [Set Up] (https://github.com/Terasology/JoshariasSurvival/wiki/SetUp)
+* [Set Up](https://github.com/Terasology/JoshariasSurvival/wiki/SetUp)
 * [Hunger & Thirst](https://github.com/Terasology/JoshariasSurvival/wiki/Hunger-&-Thirst)
 * [Berries](https://github.com/Terasology/JoshariasSurvival/wiki/Berries)
 * [Skill Tree](https://github.com/Terasology/JoshariasSurvival/wiki/Skill-Tree)
