@@ -3,7 +3,7 @@
 ### Part 1.) Player is able to plant and grow berries.
 1. Open command prompt pressing `f1`.
 2. Get berry using `give blueberry`.
-3. Equip berry and right click on any ground.
+3. Equip berry and right click on ground.
 <br/>**Verify:** Berry bush is planted where berry was placed.
 4. Wait a few seconds
 <br/>**Verify:** 
