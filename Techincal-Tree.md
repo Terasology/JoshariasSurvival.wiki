@@ -41,7 +41,7 @@ Before testing these test cases, make sure to create a fresh new world using the
 
 ![CrudeHammerCraft](https://user-images.githubusercontent.com/47373656/57495768-44b64400-7295-11e9-9cc9-e681c3cce4b9.PNG)
 
-### Crafting too with “Tool” required
+### Crafting tool with “Tool” required
 1. Obtain two Crude Hammers from crafting one or:
 	Press ~ key to open console
 	Type “give CrudeHammer 2”
